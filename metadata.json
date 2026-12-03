@@ -1,0 +1,6 @@
+{
+  "name": "NusaHitung",
+  "description": "Game RPG petualangan matematika pixel art 100% offline bergaya Kairosoft untuk siswa Kelas 1–6 SD berbasis CPA, Kumon, dan Sakamoto.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

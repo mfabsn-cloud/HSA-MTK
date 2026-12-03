@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">NusaHitung</string>
+    <string name="app_subtitle">Petualangan Matematika Nusantara • Kelas 1–6 SD</string>
+    <string name="exit_dialog_title">Keluar dari NusaHitung?</string>
+    <string name="exit_dialog_message">Yakin ingin keluar dari NusaHitung? Semua progres petualanganmu sudah disimpan dengan aman.</string>
+    <string name="save_success_toast">Progres berhasil disimpan!</string>
+</resources>
